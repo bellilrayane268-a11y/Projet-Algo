@@ -3,7 +3,7 @@
 
 #include "etudiant.h"
 
- // (ABR) indexé sur la moyenne générale.
+ // (ABR) indexé sur la moyenne générale.g
 // Clé = somme des 5 notes (entier) = 5 x moyenne. Comparaison exacte,
  //Moyennes identiques : les doublons vont dans le sous-arbre DROIT.
     //Invariant : gauche < cle <= droit.
@@ -16,7 +16,7 @@
 
 typedef struct NoeudABR {
     etudiant e;
-    int cle;                    //sommes des notes 
+    float  cle;                    //sommes des notes 
     struct NoeudABR *gauche;
     struct NoeudABR *droit;
 } NoeudABR;
